@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.dart_tool/
+.packages
+build/
+*.log
+.DS_Store
