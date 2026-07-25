@@ -10,43 +10,21 @@ Runnable integration examples live in [`dnotifier-examples/`](./dnotifier-exampl
 |----------|------|
 | Customer support agent | [dnotifier-examples/use-cases/customer-support-agent](./dnotifier-examples/use-cases/customer-support-agent) |
 | Knowledge base chat | [dnotifier-examples/use-cases/knowledge-base-chat](./dnotifier-examples/use-cases/knowledge-base-chat) |
+| Meeting summarizer | [dnotifier-examples/use-cases/meeting-summarizer](./dnotifier-examples/use-cases/meeting-summarizer) |
+| AI workflow automation | [dnotifier-examples/use-cases/ai-workflow-automation](./dnotifier-examples/use-cases/ai-workflow-automation) |
 
-### Run — customer support agent
-
-```bash
-# TypeScript
-cd dnotifier-examples/use-cases/customer-support-agent/typescript
-cp .env.example .env && npm install && npm start
-
-# Python
-cd dnotifier-examples/use-cases/customer-support-agent/python
-cp .env.example .env
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt && python main.py
-
-# Dart
-cd dnotifier-examples/use-cases/customer-support-agent/dart
-cp .env.example .env && dart pub get && dart run bin/main.dart
-```
-
-### Run — knowledge base chat
+### Run (TypeScript quick start)
 
 ```bash
-# TypeScript
-cd dnotifier-examples/use-cases/knowledge-base-chat/typescript
+# Meeting summarizer
+cd dnotifier-examples/use-cases/meeting-summarizer/typescript
 cp .env.example .env && npm install && npm start
 
-# Python
-cd dnotifier-examples/use-cases/knowledge-base-chat/python
-cp .env.example .env
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt && python main.py
-
-# Dart
-cd dnotifier-examples/use-cases/knowledge-base-chat/dart
-cp .env.example .env && dart pub get && dart run bin/main.dart
+# AI workflow automation
+cd dnotifier-examples/use-cases/ai-workflow-automation/typescript
+cp .env.example .env && npm install && npm start
 ```
 
-Set `DNOTIFIER_APP_ID` and `DNOTIFIER_SECRET` in each `.env` (from [app.dnotifier.com](https://app.dnotifier.com)).
+Set `DNOTIFIER_APP_ID` and `DNOTIFIER_SECRET` in each `.env` (from [app.dnotifier.com](https://app.dnotifier.com)). See each use-case README for Python and Dart.
 
 Product docs: [dnotifier.gitbook.io/product-docs](https://dnotifier.gitbook.io/product-docs)

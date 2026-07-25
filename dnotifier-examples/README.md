@@ -16,6 +16,8 @@ Runnable examples for integrating [DNotifier](https://dnotifier.com) — AI agen
 |----------|-----------|------|
 | Customer support agent | TypeScript, Python, Dart | [use-cases/customer-support-agent](./use-cases/customer-support-agent) |
 | Knowledge base chat | TypeScript, Python, Dart | [use-cases/knowledge-base-chat](./use-cases/knowledge-base-chat) |
+| Meeting summarizer | TypeScript, Python, Dart | [use-cases/meeting-summarizer](./use-cases/meeting-summarizer) |
+| AI workflow automation | TypeScript, Python, Dart | [use-cases/ai-workflow-automation](./use-cases/ai-workflow-automation) |
 
 ## Run examples
 
@@ -24,34 +26,32 @@ Create an app at [app.dnotifier.com](https://app.dnotifier.com). In each project
 ### Customer support agent
 
 ```bash
-# TypeScript
 cd use-cases/customer-support-agent/typescript && cp .env.example .env && npm install && npm start
-
-# Python
-cd use-cases/customer-support-agent/python && cp .env.example .env
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt && python main.py
-
-# Dart
-cd use-cases/customer-support-agent/dart && cp .env.example .env && dart pub get && dart run bin/main.dart
+# python: …/python && python main.py
+# dart: …/dart && dart run bin/main.dart
 ```
 
 ### Knowledge base chat
 
 ```bash
-# TypeScript
 cd use-cases/knowledge-base-chat/typescript && cp .env.example .env && npm install && npm start
-
-# Python
-cd use-cases/knowledge-base-chat/python && cp .env.example .env
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt && python main.py
-
-# Dart
-cd use-cases/knowledge-base-chat/dart && cp .env.example .env && dart pub get && dart run bin/main.dart
 ```
 
-After start you should see a `you>` prompt. Try a question, then `/quit`.
+### Meeting summarizer
+
+```bash
+cd use-cases/meeting-summarizer/typescript && cp .env.example .env && npm install && npm start
+# then: /sample → /summarize
+```
+
+### AI workflow automation
+
+```bash
+cd use-cases/ai-workflow-automation/typescript && cp .env.example .env && npm install && npm start
+# then: /demo
+```
+
+Full Python/Dart run blocks live in each use-case README.
 
 Docs: [dnotifier.gitbook.io/product-docs](https://dnotifier.gitbook.io/product-docs).
 
@@ -59,4 +59,4 @@ Docs: [dnotifier.gitbook.io/product-docs](https://dnotifier.gitbook.io/product-d
 
 1. Open the use-case `README.md` for goals, prompts, and API mapping.
 2. Pick a language folder and follow its **Run** section.
-3. Copy the pattern (`client` → knowledge base → `sendAI` with prompts) into your app.
+3. Copy the pattern into your app.
