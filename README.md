@@ -4,7 +4,7 @@ Unified AI Infrastructure Platform combining agent orchestration, real-time mess
 
 ## Examples
 
-Runnable integration examples live in [`dnotifier-examples/`](./dnotifier-examples).
+Runnable integration examples live in [`dnotifier-examples/`](./dnotifier-examples). Each use case includes **TypeScript (Node)**, **Python**, and **Dart**, with run instructions in that use case’s README.
 
 | Use case | Path |
 |----------|------|
@@ -13,18 +13,4 @@ Runnable integration examples live in [`dnotifier-examples/`](./dnotifier-exampl
 | Meeting summarizer | [dnotifier-examples/use-cases/meeting-summarizer](./dnotifier-examples/use-cases/meeting-summarizer) |
 | AI workflow automation | [dnotifier-examples/use-cases/ai-workflow-automation](./dnotifier-examples/use-cases/ai-workflow-automation) |
 
-### Run (TypeScript quick start)
-
-```bash
-# Meeting summarizer
-cd dnotifier-examples/use-cases/meeting-summarizer/typescript
-cp .env.example .env && npm install && npm start
-
-# AI workflow automation
-cd dnotifier-examples/use-cases/ai-workflow-automation/typescript
-cp .env.example .env && npm install && npm start
-```
-
-Set `DNOTIFIER_APP_ID` and `DNOTIFIER_SECRET` in each `.env` (from [app.dnotifier.com](https://app.dnotifier.com)). See each use-case README for Python and Dart.
-
-Product docs: [dnotifier.gitbook.io/product-docs](https://dnotifier.gitbook.io/product-docs)
+Create an app and credentials at [app.dnotifier.com](https://app.dnotifier.com). Product docs: [dnotifier.gitbook.io/product-docs](https://dnotifier.gitbook.io/product-docs).
