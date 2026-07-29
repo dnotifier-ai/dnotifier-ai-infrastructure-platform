@@ -20,6 +20,8 @@ Each use case ships the same three implementations:
 | Knowledge base chat | [use-cases/knowledge-base-chat](./use-cases/knowledge-base-chat) |
 | Meeting summarizer | [use-cases/meeting-summarizer](./use-cases/meeting-summarizer) |
 | AI workflow automation | [use-cases/ai-workflow-automation](./use-cases/ai-workflow-automation) |
+| Multi-agent research | [use-cases/multi-agent-research](./use-cases/multi-agent-research) |
+| Semantic search | [use-cases/semantic-search](./use-cases/semantic-search) |
 
 Open a use-case README for goals and API mapping, then open `typescript/`, `python/`, or `dart/` for language-specific **Run** steps.
 

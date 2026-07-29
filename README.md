@@ -12,5 +12,7 @@ Runnable integration examples live in [`dnotifier-examples/`](./dnotifier-exampl
 | Knowledge base chat | [dnotifier-examples/use-cases/knowledge-base-chat](./dnotifier-examples/use-cases/knowledge-base-chat) |
 | Meeting summarizer | [dnotifier-examples/use-cases/meeting-summarizer](./dnotifier-examples/use-cases/meeting-summarizer) |
 | AI workflow automation | [dnotifier-examples/use-cases/ai-workflow-automation](./dnotifier-examples/use-cases/ai-workflow-automation) |
+| Multi-agent research | [dnotifier-examples/use-cases/multi-agent-research](./dnotifier-examples/use-cases/multi-agent-research) |
+| Semantic search | [dnotifier-examples/use-cases/semantic-search](./dnotifier-examples/use-cases/semantic-search) |
 
 Create an app and credentials at [app.dnotifier.com](https://app.dnotifier.com). Product docs: [dnotifier.gitbook.io/product-docs](https://dnotifier.gitbook.io/product-docs).
