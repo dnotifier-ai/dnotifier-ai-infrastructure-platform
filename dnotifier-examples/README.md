@@ -22,6 +22,8 @@ Each use case ships the same three implementations:
 | AI workflow automation | [use-cases/ai-workflow-automation](./use-cases/ai-workflow-automation) |
 | Multi-agent research | [use-cases/multi-agent-research](./use-cases/multi-agent-research) |
 | Semantic search | [use-cases/semantic-search](./use-cases/semantic-search) |
+| Document Q&A | [use-cases/document-qa](./use-cases/document-qa) |
+| Internal knowledge assistant | [use-cases/internal-knowledge-assistant](./use-cases/internal-knowledge-assistant) |
 
 Open a use-case README for goals and API mapping, then open `typescript/`, `python/`, or `dart/` for language-specific **Run** steps.
 

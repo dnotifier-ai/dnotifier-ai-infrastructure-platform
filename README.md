@@ -14,5 +14,7 @@ Runnable integration examples live in [`dnotifier-examples/`](./dnotifier-exampl
 | AI workflow automation | [dnotifier-examples/use-cases/ai-workflow-automation](./dnotifier-examples/use-cases/ai-workflow-automation) |
 | Multi-agent research | [dnotifier-examples/use-cases/multi-agent-research](./dnotifier-examples/use-cases/multi-agent-research) |
 | Semantic search | [dnotifier-examples/use-cases/semantic-search](./dnotifier-examples/use-cases/semantic-search) |
+| Document Q&A | [dnotifier-examples/use-cases/document-qa](./dnotifier-examples/use-cases/document-qa) |
+| Internal knowledge assistant | [dnotifier-examples/use-cases/internal-knowledge-assistant](./dnotifier-examples/use-cases/internal-knowledge-assistant) |
 
 Create an app and credentials at [app.dnotifier.com](https://app.dnotifier.com). Product docs: [dnotifier.gitbook.io/product-docs](https://dnotifier.gitbook.io/product-docs).

@@ -1,0 +1,23 @@
+{
+  "name": "dnotifier-internal-knowledge-assistant-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Internal knowledge assistant using DNotifier (realtime WebSocket team chat + knowledge-base answers)",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@dnotifier-realtime/dnotifier": "^1.1.20",
+    "dotenv": "^16.4.7",
+    "ws": "^8.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/ws": "^8.5.14",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
