@@ -24,6 +24,7 @@ Each use case ships the same three implementations:
 | Semantic search | [use-cases/semantic-search](./use-cases/semantic-search) |
 | Document Q&A | [use-cases/document-qa](./use-cases/document-qa) |
 | Internal knowledge assistant | [use-cases/internal-knowledge-assistant](./use-cases/internal-knowledge-assistant) |
+| Persistent chat sessions | [use-cases/persistent-chat-sessions](./use-cases/persistent-chat-sessions) |
 
 Open a use-case README for goals and API mapping, then open `typescript/`, `python/`, or `dart/` for language-specific **Run** steps.
 

@@ -16,5 +16,6 @@ Runnable integration examples live in [`dnotifier-examples/`](./dnotifier-exampl
 | Semantic search | [dnotifier-examples/use-cases/semantic-search](./dnotifier-examples/use-cases/semantic-search) |
 | Document Q&A | [dnotifier-examples/use-cases/document-qa](./dnotifier-examples/use-cases/document-qa) |
 | Internal knowledge assistant | [dnotifier-examples/use-cases/internal-knowledge-assistant](./dnotifier-examples/use-cases/internal-knowledge-assistant) |
+| Persistent chat sessions | [dnotifier-examples/use-cases/persistent-chat-sessions](./dnotifier-examples/use-cases/persistent-chat-sessions) |
 
 Create an app and credentials at [app.dnotifier.com](https://app.dnotifier.com). Product docs: [dnotifier.gitbook.io/product-docs](https://dnotifier.gitbook.io/product-docs).

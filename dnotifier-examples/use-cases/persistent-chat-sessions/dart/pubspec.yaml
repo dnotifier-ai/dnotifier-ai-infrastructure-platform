@@ -1,0 +1,13 @@
+name: dnotifier_persistent_chat_sessions
+description: Persistent chat sessions example using DNotifier (sessionId, history, delete)
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  dnotifier: ^1.1.13
+
+dev_dependencies:
+  lints: ^3.0.0

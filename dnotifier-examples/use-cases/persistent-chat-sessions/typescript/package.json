@@ -1,0 +1,21 @@
+{
+  "name": "dnotifier-persistent-chat-sessions-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persistent chat sessions example using DNotifier (sessionId, history, delete)",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@dnotifier-realtime/dnotifier": "^1.1.20",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
