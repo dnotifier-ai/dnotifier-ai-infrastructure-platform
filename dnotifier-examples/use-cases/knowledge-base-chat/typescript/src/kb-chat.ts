@@ -38,7 +38,7 @@ export async function askKnowledgeBase(
     senderId: options.senderId,
     sessionId: options.sessionId,
     saveHistory: options.saveHistory ?? true,
-    message: {
+    input: {
       useKnowledgeBase: options.useKnowledgeBase,
       messages: buildKbMessages(question, {
         useKnowledgeBase: options.useKnowledgeBase,

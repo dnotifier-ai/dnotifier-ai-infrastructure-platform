@@ -40,7 +40,7 @@ export async function askSupport(
     senderId: options.senderId,
     sessionId: options.sessionId,
     saveHistory: options.saveHistory ?? true,
-    message: {
+    input: {
       useKnowledgeBase: options.useKnowledgeBase,
       messages: buildSupportMessages(question, {
         useKnowledgeBase: options.useKnowledgeBase,

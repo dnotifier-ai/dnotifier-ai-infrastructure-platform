@@ -33,7 +33,7 @@ async def classify_agent_run(ctx):
         raise WorkflowError("classify-agent: empty input", agent_name="classify-agent")
 
     ai_response = await ctx.send_ai(
-        message={
+        input={
             "messages": [
                 {
                     "role": "system",
@@ -69,7 +69,7 @@ async def draft_agent_run(ctx):
     urgency = (input_data.get("urgency") if isinstance(input_data, dict) else None) or ctx.state.get("urgency") or "medium"
 
     ai_response = await ctx.send_ai(
-        message={
+        input={
             "messages": [
                 {
                     "role": "system",
@@ -96,7 +96,7 @@ async def polish_agent_run(ctx):
     draft = str(input_data.get("draft") or ctx.state.get("draft") or "")
 
     ai_response = await ctx.send_ai(
-        message={
+        input={
             "messages": [
                 {
                     "role": "system",

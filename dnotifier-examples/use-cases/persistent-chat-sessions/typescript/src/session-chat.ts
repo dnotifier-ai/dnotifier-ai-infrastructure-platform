@@ -43,7 +43,7 @@ export async function sendChatTurn(
     senderId: options.senderId,
     sessionId: options.sessionId,
     saveHistory: options.saveHistory ?? true,
-    message: {
+    input: {
       messages: buildSessionMessages(userMessage),
     },
   } as Parameters<DNotifier["sendAI"]>[0] & {

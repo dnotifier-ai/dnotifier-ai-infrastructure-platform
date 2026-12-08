@@ -30,7 +30,7 @@ export const classifyAgent = DNotifier.defineAgent({
     }
 
     const aiResponse = await ctx.sendAI({
-      message: {
+      input: {
         messages: [
           {
             role: "system",
@@ -81,7 +81,7 @@ export const draftAgent = DNotifier.defineAgent({
     const urgency = input.urgency ?? (stateOf(ctx).urgency as string) ?? "medium";
 
     const aiResponse = await ctx.sendAI({
-      message: {
+      input: {
         messages: [
           {
             role: "system",
@@ -108,7 +108,7 @@ export const polishAgent = DNotifier.defineAgent({
     const draft = String(input.draft ?? stateOf(ctx).draft ?? "");
 
     const aiResponse = await ctx.sendAI({
-      message: {
+      input: {
         messages: [
           {
             role: "system",

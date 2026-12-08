@@ -32,7 +32,7 @@ async def market_analyst_run(ctx):
         raise WorkflowError("market-analyst: empty question", agent_name="market-analyst")
 
     ai_response = await ctx.send_ai(
-        message={
+        input={
             "messages": [
                 {
                     "role": "system",
@@ -61,7 +61,7 @@ async def technical_analyst_run(ctx):
         )
 
     ai_response = await ctx.send_ai(
-        message={
+        input={
             "messages": [
                 {
                     "role": "system",
@@ -97,7 +97,7 @@ async def synthesizer_run(ctx):
     )
 
     ai_response = await ctx.send_ai(
-        message={
+        input={
             "messages": [
                 {
                     "role": "system",

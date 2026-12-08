@@ -1,2 +1,2 @@
-dnotifier>=1.0.2
+dnotifier>=1.0.18
 python-dotenv>=1.0.0

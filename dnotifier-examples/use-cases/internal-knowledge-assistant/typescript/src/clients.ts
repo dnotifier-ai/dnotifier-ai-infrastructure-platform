@@ -27,8 +27,8 @@ export function createRealtimeClient(options: {
     onConnected: () => {
       console.log("Realtime channel connected (ws)");
     },
-    onMessage: (message: InboundMessage) => {
-      options.onInbound(message);
+    onMessage: (message: unknown) => {
+      options.onInbound(message as InboundMessage);
     },
     onDisconnected: () => {
       console.log("Realtime channel disconnected");

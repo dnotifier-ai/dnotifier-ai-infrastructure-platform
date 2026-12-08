@@ -53,7 +53,7 @@ Future<AskKbResult> askKnowledgeBase(
     senderId: senderId,
     sessionId: sessionId,
     saveHistory: saveHistory,
-    message: {
+    input: {
       'useKnowledgeBase': useKnowledgeBase,
       'messages': buildKbMessages(
         question,

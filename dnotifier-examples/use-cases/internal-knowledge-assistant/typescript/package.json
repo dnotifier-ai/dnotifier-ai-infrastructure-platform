@@ -10,7 +10,7 @@
   },
   "engines": { "node": ">=18" },
   "dependencies": {
-    "@dnotifier-realtime/dnotifier": "^1.1.20",
+    "@dnotifier-realtime/dnotifier": "^1.1.42",
     "dotenv": "^16.4.7",
     "ws": "^8.18.1"
   },

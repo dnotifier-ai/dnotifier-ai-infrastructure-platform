@@ -30,7 +30,7 @@ export const marketAnalyst = DNotifier.defineAgent({
     }
 
     const aiResponse = await ctx.sendAI({
-      message: {
+      input: {
         messages: [
           {
             role: "system",
@@ -62,7 +62,7 @@ export const technicalAnalyst = DNotifier.defineAgent({
     }
 
     const aiResponse = await ctx.sendAI({
-      message: {
+      input: {
         messages: [
           {
             role: "system",
@@ -98,7 +98,7 @@ export const synthesizer = DNotifier.defineAgent({
       input.technicalFindings ?? String(stateOf(ctx).technicalFindings ?? "");
 
     const aiResponse = await ctx.sendAI({
-      message: {
+      input: {
         messages: [
           {
             role: "system",

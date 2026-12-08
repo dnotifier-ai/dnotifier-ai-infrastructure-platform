@@ -53,7 +53,7 @@ Future<AskSupportResult> askSupport(
     senderId: senderId,
     sessionId: sessionId,
     saveHistory: saveHistory,
-    message: {
+    input: {
       'useKnowledgeBase': useKnowledgeBase,
       'messages': buildSupportMessages(
         question,

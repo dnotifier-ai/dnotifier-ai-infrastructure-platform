@@ -36,7 +36,7 @@ final classifyAgent = defineAgent(
     }
 
     final aiResponse = await ctx.sendAI(
-      message: {
+      input: {
         'messages': [
           {
             'role': 'system',
@@ -91,7 +91,7 @@ final draftAgent = defineAgent(
     final urgency = input['urgency'] ?? ctx.state['urgency'] ?? 'medium';
 
     final aiResponse = await ctx.sendAI(
-      message: {
+      input: {
         'messages': [
           {
             'role': 'system',
@@ -118,7 +118,7 @@ final polishAgent = defineAgent(
     final draft = (input['draft'] ?? ctx.state['draft'] ?? '').toString();
 
     final aiResponse = await ctx.sendAI(
-      message: {
+      input: {
         'messages': [
           {
             'role': 'system',

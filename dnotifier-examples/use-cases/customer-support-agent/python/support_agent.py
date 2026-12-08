@@ -55,7 +55,7 @@ async def ask_support(
         sender_id=sender_id,
         session_id=session_id,
         save_history=save_history,
-        message={
+        input={
             "useKnowledgeBase": use_knowledge_base,
             "messages": build_support_messages(
                 question, use_knowledge_base=use_knowledge_base
