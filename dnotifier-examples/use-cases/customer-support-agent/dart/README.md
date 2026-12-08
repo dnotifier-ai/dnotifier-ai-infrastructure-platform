@@ -1,11 +1,11 @@
-# Customer support agent — Dart
+# Customer support agent, Dart
 
 Runnable CLI that connects to DNotifier, seeds a support knowledge base, and chats with a production-style support agent.
 
 ## Prerequisites
 
 - Dart SDK 3.0+
-- DNotifier app with AI enabled — [app.dnotifier.com](https://app.dnotifier.com)
+- DNotifier app with AI enabled, [app.dnotifier.com](https://app.dnotifier.com)
 - `DNOTIFIER_APP_ID` and `DNOTIFIER_SECRET`
 
 ## Run
@@ -13,7 +13,7 @@ Runnable CLI that connects to DNotifier, seeds a support knowledge base, and cha
 ```bash
 cd dnotifier-examples/use-cases/customer-support-agent/dart
 cp .env.example .env
-# edit .env — set DNOTIFIER_APP_ID and DNOTIFIER_SECRET
+# edit .env, set DNOTIFIER_APP_ID and DNOTIFIER_SECRET
 
 dart pub get
 dart run bin/main.dart

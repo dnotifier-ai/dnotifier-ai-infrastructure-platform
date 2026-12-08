@@ -1,4 +1,4 @@
-# Document Q&A — Dart
+# Document Q&A, Dart
 
 ## Run
 
@@ -21,7 +21,7 @@ dart run bin/main.dart
 | `/get <recordId>` | `getDocument` |
 | `/update <recordId> <path>` | `updateDocument` from a file |
 | `/delete <recordId>` | `deleteDocument` |
-| `/search <query>` | `search` — raw retrieval hits |
+| `/search <query>` | `search`: raw retrieval hits |
 | `/kb on\|off` | Toggle grounding |
 | `/history` | `fetchAIHistory` |
 | `/reset` | New session id |
@@ -42,8 +42,8 @@ dart run bin/main.dart
 
 | Var | Default | Purpose |
 |-----|---------|---------|
-| `DNOTIFIER_APP_ID` | — | Required |
-| `DNOTIFIER_SECRET` | — | Required |
+| `DNOTIFIER_APP_ID` |, | Required |
+| `DNOTIFIER_SECRET` |, | Required |
 | `DNOTIFIER_USER_ID` | `document-qa-demo` | Owns the indexed documents |
 | `DOCS_DIR` | `../sample-docs` | Folder ingested on startup |
 | `INGEST_ON_START` | `true` | Skip startup ingest when `false` |

@@ -1,4 +1,4 @@
-# AI workflow automation — TypeScript (Node)
+# AI workflow automation, TypeScript (Node)
 
 ## Run
 

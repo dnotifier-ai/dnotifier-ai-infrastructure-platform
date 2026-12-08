@@ -1,11 +1,11 @@
-# Customer support agent — TypeScript (Node)
+# Customer support agent, TypeScript (Node)
 
 Runnable CLI that connects to DNotifier, seeds a support knowledge base, and chats with a production-style support agent.
 
 ## Prerequisites
 
 - Node.js 18+
-- DNotifier app with AI enabled — [app.dnotifier.com](https://app.dnotifier.com)
+- DNotifier app with AI enabled, [app.dnotifier.com](https://app.dnotifier.com)
 - `DNOTIFIER_APP_ID` and `DNOTIFIER_SECRET`
 
 ## Run
@@ -13,7 +13,7 @@ Runnable CLI that connects to DNotifier, seeds a support knowledge base, and cha
 ```bash
 cd dnotifier-examples/use-cases/customer-support-agent/typescript
 cp .env.example .env
-# edit .env — set DNOTIFIER_APP_ID and DNOTIFIER_SECRET
+# edit .env, set DNOTIFIER_APP_ID and DNOTIFIER_SECRET
 
 npm install
 npm start

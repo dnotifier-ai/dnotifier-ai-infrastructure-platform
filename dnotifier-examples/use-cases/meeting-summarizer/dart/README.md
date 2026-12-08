@@ -1,4 +1,4 @@
-# Meeting summarizer — Dart
+# Meeting summarizer, Dart
 
 ## Run
 

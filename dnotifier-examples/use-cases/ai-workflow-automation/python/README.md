@@ -1,4 +1,4 @@
-# AI workflow automation — Python
+# AI workflow automation, Python
 
 ## Run
 

@@ -1,6 +1,6 @@
 # Semantic search
 
-Index documents and run meaning-based retrieval with DNotifier `search` (limit, minSimilarity, filterbySource). Search-first — not full RAG chat (see knowledge-base-chat for that).
+Index documents and run meaning-based retrieval with DNotifier `search` (limit, minSimilarity, filterbySource). Search-first, not full RAG chat (see knowledge-base-chat for that).
 
 ## Run examples
 

@@ -1,4 +1,4 @@
-# Document Q&A — Python
+# Document Q&A, Python
 
 ## Run
 
@@ -22,7 +22,7 @@ python main.py
 | `/get <recordId>` | `get_document` |
 | `/update <recordId> <path>` | `update_document` from a file |
 | `/delete <recordId>` | `delete_document` |
-| `/search <query>` | `search` — raw retrieval hits |
+| `/search <query>` | `search`: raw retrieval hits |
 | `/kb on\|off` | Toggle grounding |
 | `/history` | `fetch_ai_history` |
 | `/reset` | New session id |
@@ -42,8 +42,8 @@ python main.py
 
 | Var | Default | Purpose |
 |-----|---------|---------|
-| `DNOTIFIER_APP_ID` | — | Required |
-| `DNOTIFIER_SECRET` | — | Required |
+| `DNOTIFIER_APP_ID` |, | Required |
+| `DNOTIFIER_SECRET` |, | Required |
 | `DNOTIFIER_USER_ID` | `document-qa-demo` | Owns the indexed documents |
 | `DOCS_DIR` | `../sample-docs` | Folder ingested on startup |
 | `INGEST_ON_START` | `true` | Skip startup ingest when `false` |

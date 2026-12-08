@@ -18,7 +18,7 @@ Owner: Platform team. Escalation: #platform-oncall.
 ## Rollback
 
 Run `deploy rollback --to <previous-tag>`. Rollback takes about 3 minutes.
-Roll back first, investigate second — never debug in front of live traffic.
+Roll back first, investigate second, and never debug in front of live traffic.
 
 ## Post-deploy
 

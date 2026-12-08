@@ -1,4 +1,4 @@
-# Internal knowledge assistant — Python
+# Internal knowledge assistant, Python
 
 ## Run
 
@@ -32,7 +32,7 @@ The prompt is read with `asyncio.to_thread`, so inbound messages print while you
 | `/seed` | Index the sample handbook |
 | `/add Title \| content` | `add_document` |
 | `/list` | `list_documents` |
-| `/search <query>` | `search` — raw retrieval hits |
+| `/search <query>` | `search`: raw retrieval hits |
 | `/kb on\|off` | Toggle grounding |
 | `/reset` | New session id |
 | `/quit` | Exit |
@@ -51,8 +51,8 @@ The prompt is read with `asyncio.to_thread`, so inbound messages print while you
 
 | Var | Default | Purpose |
 |-----|---------|---------|
-| `DNOTIFIER_APP_ID` | — | Required |
-| `DNOTIFIER_SECRET` | — | Required |
+| `DNOTIFIER_APP_ID` |, | Required |
+| `DNOTIFIER_SECRET` |, | Required |
 | `DNOTIFIER_USER_ID` | `alex` | Who you are on the realtime channel |
 | `TEAMMATE_ID` | `jordan` | Who `/dm` messages |
 | `SEED_KB` | `true` | Index the sample handbook on startup |

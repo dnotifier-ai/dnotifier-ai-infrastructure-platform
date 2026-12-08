@@ -1,4 +1,4 @@
-# Semantic search — TypeScript (Node)
+# Semantic search, TypeScript (Node)
 
 ## Run
 
