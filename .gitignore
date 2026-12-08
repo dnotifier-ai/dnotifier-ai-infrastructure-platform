@@ -1,0 +1,22 @@
+# Dependencies and builds
+node_modules/
+dist/
+build/
+.dart_tool/
+.packages
+
+# Python environments (they contain installed SDK files; never commit them)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local files
+*.log
+.DS_Store
+.session
