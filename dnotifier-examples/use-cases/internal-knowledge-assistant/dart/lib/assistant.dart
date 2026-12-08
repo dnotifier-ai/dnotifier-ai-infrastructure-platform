@@ -54,7 +54,7 @@ Future<AskInternalResult> askInternal(
     senderId: senderId,
     sessionId: sessionId,
     saveHistory: saveHistory,
-    message: {
+    input: {
       'useKnowledgeBase': useKnowledgeBase,
       'messages': buildInternalMessages(
         question,

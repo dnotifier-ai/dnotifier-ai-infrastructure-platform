@@ -1,4 +1,4 @@
-# Meeting summarizer — Python
+# Meeting summarizer, Python
 
 ## Run
 

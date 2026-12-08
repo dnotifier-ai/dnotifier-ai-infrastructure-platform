@@ -64,7 +64,7 @@ async def send_chat_turn(
         sender_id=sender_id,
         session_id=session_id,
         save_history=save_history,
-        message={"messages": build_session_messages(user_message)},
+        input={"messages": build_session_messages(user_message)},
     )
 
     return ChatTurnResult(

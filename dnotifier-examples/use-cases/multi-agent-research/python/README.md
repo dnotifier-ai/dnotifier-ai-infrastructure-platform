@@ -1,4 +1,4 @@
-# Multi-agent research — Python
+# Multi-agent research, Python
 
 ## Run
 

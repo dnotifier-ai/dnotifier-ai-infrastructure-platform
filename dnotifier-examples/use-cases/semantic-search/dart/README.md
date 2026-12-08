@@ -1,4 +1,4 @@
-# Semantic search — Dart
+# Semantic search, Dart
 
 ## Run
 

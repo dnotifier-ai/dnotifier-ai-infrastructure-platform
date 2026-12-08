@@ -1,11 +1,11 @@
-# Knowledge base chat — Python
+# Knowledge base chat, Python
 
 Runnable CLI for RAG chat and semantic search with DNotifier.
 
 ## Prerequisites
 
 - Python 3.9+
-- DNotifier app with AI enabled — [app.dnotifier.com](https://app.dnotifier.com)
+- DNotifier app with AI enabled, [app.dnotifier.com](https://app.dnotifier.com)
 - `DNOTIFIER_APP_ID` and `DNOTIFIER_SECRET`
 
 ## Run
@@ -13,7 +13,7 @@ Runnable CLI for RAG chat and semantic search with DNotifier.
 ```bash
 cd dnotifier-examples/use-cases/knowledge-base-chat/python
 cp .env.example .env
-# edit .env — set DNOTIFIER_APP_ID and DNOTIFIER_SECRET
+# edit .env, set DNOTIFIER_APP_ID and DNOTIFIER_SECRET
 
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate

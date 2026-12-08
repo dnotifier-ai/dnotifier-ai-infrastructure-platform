@@ -4,9 +4,9 @@ Turn meeting notes or transcripts into structured summaries with decisions and a
 
 ## What you get
 
-- **Summarizer system prompt** — fixed output sections (summary, decisions, actions, open questions)
-- **Sample transcript** — `/sample` then `/summarize`
-- **Buffer paste flow** — paste notes, then summarize via `sendAI`
+- **Summarizer system prompt**: fixed output sections (summary, decisions, actions, open questions)
+- **Sample transcript**: `/sample` then `/summarize`
+- **Buffer paste flow**: paste notes, then summarize via `sendAI`
 
 ## Run examples
 

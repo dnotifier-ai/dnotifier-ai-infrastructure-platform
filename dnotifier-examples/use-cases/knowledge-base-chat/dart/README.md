@@ -1,11 +1,11 @@
-# Knowledge base chat — Dart
+# Knowledge base chat, Dart
 
 Runnable CLI for RAG chat and semantic search with DNotifier.
 
 ## Prerequisites
 
 - Dart SDK 3.0+
-- DNotifier app with AI enabled — [app.dnotifier.com](https://app.dnotifier.com)
+- DNotifier app with AI enabled, [app.dnotifier.com](https://app.dnotifier.com)
 - `DNOTIFIER_APP_ID` and `DNOTIFIER_SECRET`
 
 ## Run
@@ -13,7 +13,7 @@ Runnable CLI for RAG chat and semantic search with DNotifier.
 ```bash
 cd dnotifier-examples/use-cases/knowledge-base-chat/dart
 cp .env.example .env
-# edit .env — set DNOTIFIER_APP_ID and DNOTIFIER_SECRET
+# edit .env, set DNOTIFIER_APP_ID and DNOTIFIER_SECRET
 
 dart pub get
 dart run bin/main.dart

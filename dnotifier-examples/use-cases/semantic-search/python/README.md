@@ -1,4 +1,4 @@
-# Semantic search — Python
+# Semantic search, Python
 
 ## Run
 

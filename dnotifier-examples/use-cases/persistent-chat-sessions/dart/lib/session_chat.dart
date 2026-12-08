@@ -63,7 +63,7 @@ Future<ChatTurnResult> sendChatTurn(
     senderId: senderId,
     sessionId: sessionId,
     saveHistory: saveHistory,
-    message: {'messages': buildSessionMessages(userMessage)},
+    input: {'messages': buildSessionMessages(userMessage)},
   );
 
   return ChatTurnResult(

@@ -22,7 +22,7 @@ export async function summarizeMeeting(
     senderId: options.senderId,
     sessionId: options.sessionId,
     saveHistory: true,
-    message: {
+    input: {
       messages: buildSummarizerMessages(transcript),
     },
   } as Parameters<DNotifier["sendAI"]>[0] & {

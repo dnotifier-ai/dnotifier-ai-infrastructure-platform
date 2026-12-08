@@ -35,7 +35,7 @@ export async function askDocuments(
     senderId: options.senderId,
     sessionId: options.sessionId,
     saveHistory: options.saveHistory ?? true,
-    message: {
+    input: {
       useKnowledgeBase: options.useKnowledgeBase,
       messages: buildDocQaMessages(question, {
         useKnowledgeBase: options.useKnowledgeBase,

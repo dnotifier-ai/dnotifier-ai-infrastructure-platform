@@ -4,12 +4,12 @@ RAG chat over indexed docs: seed / add documents, ask grounded questions, and ru
 
 ## What you get
 
-- **KB system + knowledge prompts** — answer only from indexed documentation
-- **`addKnowledgeBase`** — wraps `addDocument` / `add_document`
-- **Sample product docs** — getting started, auth, rate limits, troubleshooting
-- **Semantic search** — `/search` via DNotifier `search`
-- **List docs** — `/list` via `listDocuments`
-- **CLI chat** — session-aware `sendAI` with `useKnowledgeBase`
+- **KB system + knowledge prompts**: answer only from indexed documentation
+- **`addKnowledgeBase`**: wraps `addDocument` / `add_document`
+- **Sample product docs**: getting started, auth, rate limits, troubleshooting
+- **Semantic search**: `/search` via DNotifier `search`
+- **List docs**: `/list` via `listDocuments`
+- **CLI chat**: session-aware `sendAI` with `useKnowledgeBase`
 
 ## Run examples
 

@@ -43,7 +43,7 @@ async def summarize_meeting(
         sender_id=sender_id,
         session_id=session_id,
         save_history=True,
-        message={"messages": build_summarizer_messages(transcript)},
+        input={"messages": build_summarizer_messages(transcript)},
     )
     return {
         "summary": _extract_content(response),

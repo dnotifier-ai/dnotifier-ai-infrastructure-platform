@@ -1,6 +1,6 @@
 # Persistent chat sessions
 
-Multi-turn AI chat where **session identity and history** are the main story — not RAG or realtime.
+Multi-turn AI chat where **session identity and history** are the main story, not RAG or realtime.
 
 Every other chat example passes `sessionId` in passing. This one teaches the full lifecycle:
 
@@ -9,14 +9,14 @@ Every other chat example passes `sessionId` in passing. This one teaches the ful
 | `sendAI` + `sessionId` | Continue a thread; follow-ups share context |
 | `saveHistory` | Persist each turn server-side (toggle with `/save`) |
 | `fetchAIHistory` | Inspect stored conversation (`/history`) |
-| `deleteAIHistoryMessage` | Remove one message — e.g. PII (`/delete`) |
+| `deleteAIHistoryMessage` | Remove one message, e.g. PII (`/delete`) |
 
 ## What you'll see
 
-1. **Same session, multiple turns** — ask a question, then "what did I just ask?" — the assistant recalls the thread.
-2. **Resume across CLI restarts** — with `PERSIST_SESSION=true`, the last `sessionId` is written to `.session` and loaded on the next run.
-3. **Explicit resume** — `/resume <sessionId>` or set `DNOTIFIER_SESSION_ID` in `.env`.
-4. **History hygiene** — `/messages` lists message ids from history; `/delete <id>` removes one.
+1. **Same session, multiple turns**: ask a question, then "what did I just ask?", the assistant recalls the thread.
+2. **Resume across CLI restarts**: with `PERSIST_SESSION=true`, the last `sessionId` is written to `.session` and loaded on the next run.
+3. **Explicit resume**: `/resume <sessionId>` or set `DNOTIFIER_SESSION_ID` in `.env`.
+4. **History hygiene**: `/messages` lists message ids from history; `/delete <id>` removes one.
 
 ## Run examples
 

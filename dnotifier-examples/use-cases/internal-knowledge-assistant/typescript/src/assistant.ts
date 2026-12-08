@@ -36,7 +36,7 @@ export async function askInternal(
     senderId: options.senderId,
     sessionId: options.sessionId,
     saveHistory: options.saveHistory ?? true,
-    message: {
+    input: {
       useKnowledgeBase: options.useKnowledgeBase,
       messages: buildInternalMessages(question, {
         useKnowledgeBase: options.useKnowledgeBase,

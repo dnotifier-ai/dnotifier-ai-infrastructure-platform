@@ -1,4 +1,4 @@
-# Persistent chat sessions — TypeScript (Node)
+# Persistent chat sessions, TypeScript (Node)
 
 ## Run
 
@@ -38,10 +38,10 @@ Then chat, or try `/session` / `/history` / `/reset` / `/quit`.
 
 | Var | Default | Purpose |
 |-----|---------|---------|
-| `DNOTIFIER_APP_ID` | — | Required |
-| `DNOTIFIER_SECRET` | — | Required |
+| `DNOTIFIER_APP_ID` |, | Required |
+| `DNOTIFIER_SECRET` |, | Required |
 | `DNOTIFIER_USER_ID` | `persistent-chat-demo` | Sender id |
-| `DNOTIFIER_SESSION_ID` | — | Optional resume on startup |
+| `DNOTIFIER_SESSION_ID` |, | Optional resume on startup |
 | `PERSIST_SESSION` | `true` | Write/read `.session` file |
 | `SAVE_HISTORY` | `true` | Default for `saveHistory` |
 

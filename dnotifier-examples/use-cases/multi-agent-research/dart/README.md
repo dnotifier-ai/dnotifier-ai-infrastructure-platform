@@ -1,4 +1,4 @@
-# Multi-agent research — Dart
+# Multi-agent research, Dart
 
 ## Run
 

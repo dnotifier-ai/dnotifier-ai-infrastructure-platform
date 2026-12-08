@@ -4,11 +4,11 @@ First-line AI customer support on DNotifier: strong system + knowledge prompts, 
 
 ## What you get
 
-- **System prompt** — tone, steps, safety, escalation rules for proper support
-- **Knowledge prompt** — grounds answers in indexed support docs when RAG is on
-- **`addKnowledgeBase`** — indexes a document through DNotifier `addDocument`
-- **Sample FAQs** — password reset, refunds, shipping, contact hours
-- **CLI chat** — ask questions, seed/add docs, toggle KB, fetch history
+- **System prompt**: tone, steps, safety, escalation rules for proper support
+- **Knowledge prompt**: grounds answers in indexed support docs when RAG is on
+- **`addKnowledgeBase`**: indexes a document through DNotifier `addDocument`
+- **Sample FAQs**: password reset, refunds, shipping, contact hours
+- **CLI chat**: ask questions, seed/add docs, toggle KB, fetch history
 
 ## Run examples
 

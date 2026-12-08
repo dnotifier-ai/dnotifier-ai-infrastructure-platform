@@ -1,4 +1,4 @@
-# Internal knowledge assistant — TypeScript (Node)
+# Internal knowledge assistant, TypeScript (Node)
 
 ## Run
 
@@ -29,7 +29,7 @@ DNOTIFIER_USER_ID=jordan TEAMMATE_ID=alex SEED_KB=false npm start
 | `/seed` | Index the sample handbook |
 | `/add Title \| content` | `addDocument` |
 | `/list` | `listDocuments` |
-| `/search <query>` | `search` — raw retrieval hits |
+| `/search <query>` | `search`: raw retrieval hits |
 | `/kb on\|off` | Toggle grounding |
 | `/reset` | New session id |
 | `/quit` | Exit |
@@ -48,8 +48,8 @@ DNOTIFIER_USER_ID=jordan TEAMMATE_ID=alex SEED_KB=false npm start
 
 | Var | Default | Purpose |
 |-----|---------|---------|
-| `DNOTIFIER_APP_ID` | — | Required |
-| `DNOTIFIER_SECRET` | — | Required |
+| `DNOTIFIER_APP_ID` |, | Required |
+| `DNOTIFIER_SECRET` |, | Required |
 | `DNOTIFIER_USER_ID` | `alex` | Who you are on the realtime channel |
 | `TEAMMATE_ID` | `jordan` | Who `/dm` messages |
 | `SEED_KB` | `true` | Index the sample handbook on startup |

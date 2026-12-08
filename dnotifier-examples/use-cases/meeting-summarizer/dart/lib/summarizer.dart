@@ -51,7 +51,7 @@ Future<SummarizeResult> summarizeMeeting(
     senderId: senderId,
     sessionId: sessionId,
     saveHistory: true,
-    message: {
+    input: {
       'messages': buildSummarizerMessages(transcript),
     },
   );

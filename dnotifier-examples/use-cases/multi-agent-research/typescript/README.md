@@ -1,4 +1,4 @@
-# Multi-agent research — TypeScript (Node)
+# Multi-agent research, TypeScript (Node)
 
 ## Run
 

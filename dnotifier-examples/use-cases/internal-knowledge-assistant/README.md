@@ -4,7 +4,7 @@ An employee-facing handbook assistant that also talks to teammates in realtime. 
 
 ## Two clients, two transports
 
-The example runs the documented production pattern — one DNotifier instance per job:
+The example runs the documented production pattern, one DNotifier instance per job:
 
 | Client | Transport | Job |
 |--------|-----------|-----|
@@ -13,7 +13,7 @@ The example runs the documented production pattern — one DNotifier instance pe
 
 Request/response calls are simpler over HTTP, and keeping them off the socket leaves it free for inbound messages. In Node the WebSocket transport has no built-in implementation, so the `ws` package is passed as `WebSocketImpl`; Python and Dart use the WebSocket client bundled with their SDK.
 
-Each CLI reads input without blocking its event loop (a worker thread in Python, an async stdin stream in Dart), so a message from a teammate prints the moment it arrives — even mid-prompt.
+Each CLI reads input without blocking its event loop (a worker thread in Python, an async stdin stream in Dart), so a message from a teammate prints the moment it arrives, even mid-prompt.
 
 ## DNotifier building blocks
 

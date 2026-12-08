@@ -32,7 +32,7 @@ final marketAnalyst = defineAgent(
     }
 
     final aiResponse = await ctx.sendAI(
-      message: {
+      input: {
         'messages': [
           {
             'role': 'system',
@@ -64,7 +64,7 @@ final technicalAnalyst = defineAgent(
     }
 
     final aiResponse = await ctx.sendAI(
-      message: {
+      input: {
         'messages': [
           {
             'role': 'system',
@@ -97,7 +97,7 @@ final synthesizer = defineAgent(
         .toString();
 
     final aiResponse = await ctx.sendAI(
-      message: {
+      input: {
         'messages': [
           {
             'role': 'system',

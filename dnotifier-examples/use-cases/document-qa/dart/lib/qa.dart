@@ -53,7 +53,7 @@ Future<AskDocsResult> askDocuments(
     senderId: senderId,
     sessionId: sessionId,
     saveHistory: saveHistory,
-    message: {
+    input: {
       'useKnowledgeBase': useKnowledgeBase,
       'messages': buildDocQaMessages(
         question,

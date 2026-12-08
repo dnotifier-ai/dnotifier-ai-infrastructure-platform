@@ -1,4 +1,4 @@
-# Meeting summarizer — TypeScript (Node)
+# Meeting summarizer, TypeScript (Node)
 
 ## Run
 
